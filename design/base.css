@@ -88,3 +88,5 @@ html[data-site] .card h1{color:var(--sr-ink)}
 
 html[data-site] body .summary .stat{background:var(--sr-card);border-color:var(--sr-line)}
 html[data-site] body .summary .stat strong{color:var(--sr-blue)}
+
+html[data-site] body .deploy-info { opacity:1; color:var(--sr-muted); }
