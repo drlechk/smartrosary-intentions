@@ -79,7 +79,6 @@ html[data-site] main :is(.hero,.card>.hero){text-align:left;justify-content:flex
 html[data-site] main .hero-icon{display:none}
 html[data-site] body :is(.clip,.clip-card,.summary,.panel,.tools,.panel-box,.item,.entry,.field,.metadata,.preview-card,.platform,.changelog,.release,.download-box,.app-card,.summary-card){background:var(--sr-card);color:var(--sr-ink);border-color:var(--sr-line)}
 html[data-site] body :is(.muted,.lead,.clip-text,.clip-title,.clip-meta,.clip-code,.clip-details,.pill,.hint,.field label,.summary strong,.summary span,.summary small,.card p,.panel p){color:var(--sr-muted)}
-html[data-site] body .hero .lead{max-width:620px;background:var(--sr-card);border-radius:9px;padding:8px 12px}
 html[data-site] body .panel .hero .summary{border-radius:12px}
 html[data-site] body .card a.btn.primary{background:var(--sr-blue);color:var(--sr-on)}
 html[data-site] body header label{color:var(--sr-muted)}
@@ -143,3 +142,12 @@ html[data-site] body header.sr-mast .sr-burger { order:-2 }
 html[data-site] body header.sr-mast :is(.header-controls,.sr-tools,.selector-row,.lang) #sr-mode {order:-1}
 html[data-site] body header.sr-mast .toolbar-top button {box-sizing:border-box;height:42px}
 html[data-site] body header.sr-mast a.sr-home {justify-self:start}
+
+html[data-site] main .hero {min-height:114px; box-sizing:border-box}
+html[data-site] main .hero h1 {margin:0; overflow-wrap:anywhere}
+html[data-site] main .sr-intro, html[data-site] main .card > .lead {
+  margin:16px 0; border:1px solid var(--sr-line); padding:16px 20px;
+  border-radius:14px; background:var(--sr-card); line-height:1.6; max-width:none;
+}
+html[data-site] main .sr-intro .lead {max-width:76ch; margin:0}
+html[data-site] main .sr-intro .summary {margin-top:14px; background:none; padding:0}
