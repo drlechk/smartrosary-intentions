@@ -6,6 +6,10 @@ public intention preview page.
 This repository owns the intention content. The intentions editor owns manual
 editing, import/export, NVS encoding, validation, and BLE upload behavior.
 
+[Open website](https://drlechk.github.io/smartrosary-intentions/)
+
+The Smart Rosary logo opens the [dashboard](https://drlechk.github.io/smartrosary-dashboard/).
+
 ## Contents
 
 - `intentions/*.json` contains single-intention preset source data.
