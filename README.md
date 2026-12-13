@@ -8,7 +8,7 @@ editing, import/export, NVS encoding, validation, and BLE upload behavior.
 
 [Open website](https://drlechk.github.io/smartrosary-intentions/)
 
-The Smart Rosary logo opens the [dashboard](https://drlechk.github.io/smartrosary-dashboard/).
+The Smart Rosary logo opens the [product home page](https://drlechk.github.io/smartrosary/).
 
 ## Contents
 
