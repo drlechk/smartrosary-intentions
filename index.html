@@ -392,7 +392,7 @@
 </head>
 <body>
   <header class="sr-mast">
-    <a class="home-link sr-home" href="https://drlechk.github.io/smartrosary/" aria-label="Smart Rosary"><img src="favicon.svg" alt="" role="presentation">Smart Rosary</a>
+    <a class="home-link sr-home" href="https://drlechk.github.io/smartrosary/" aria-label="Smart Rosary"><img src="favicon.svg" alt="" role="presentation"><div class="sr-wordmark">Smart Rosary<span>Intencje</span></div></a>
     <div class="selector-row">
         <button id="sr-mode" type="button" hidden aria-label="Theme"></button>
       <label for="uiLanguage" id="uiLanguageLabel">Język strony:</label>
@@ -736,6 +736,7 @@
       $('uiLanguageLabel').textContent = t('uiLanguage');
       $('uiLanguage').setAttribute('aria-label', t('uiLanguage'));
       $('pageTitle').textContent = t('pageTitle');
+      document.querySelector('.sr-wordmark span').textContent = t('pageTitle');
       $('pageLead').textContent = t('pageLead');
       $('summaryStats').setAttribute('aria-label', t('summaryLabel'));
       $('statItemsLabel').textContent = t('statItems');
