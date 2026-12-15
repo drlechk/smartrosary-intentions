@@ -8,6 +8,8 @@ editing, import/export, NVS encoding, validation, and BLE upload behavior.
 
 [Open website](https://drlechk.github.io/smartrosary-intentions/)
 
+☕ Enjoying Smart Rosary? [Buy me a coffee](https://buymeacoffee.com/drlechk) to support the project.
+
 The Smart Rosary logo opens the [product home page](https://drlechk.github.io/smartrosary/).
 
 ## Contents
