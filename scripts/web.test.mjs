@@ -83,3 +83,12 @@ test('saved choice wins over system settings and translated labels track the nex
   render();
   assert.equal(button.title, 'Dark mode');
 });
+
+test('published catalog carries the language of each source', () => {
+  const { items } = JSON.parse(readFileSync('dist/intentions-data.json'));
+  for (const item of items) {
+    const source = JSON.parse(readFileSync(item.source));
+    assert.ok(item.language);
+    assert.equal(item.language, Intl.getCanonicalLocales(source.language)[0]);
+  }
+});

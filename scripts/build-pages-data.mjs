@@ -39,12 +39,20 @@ function entryCountText(count) {
   return count === 1 ? '1 intention' : `${count} intentions`;
 }
 
+function languageOf(item, file) {
+  const language = item.language;
+  if (typeof language !== 'string' || !/^[a-z]{2,3}(-[A-Za-z0-9]{2,8})*$/.test(language))
+    throw new Error('Missing or invalid language in ' + file);
+  return Intl.getCanonicalLocales(language)[0];
+}
+
 function normalizeSingle(sourceId, file, item) {
   const id = item.id || sourceId;
   const title = item.title || item.label || id;
   const desc = item.desc || item.description || '';
   return {
     id,
+    language: languageOf(item, file),
     label: item.label || title,
     type: 'intention',
     typeLabel: 'Single intention',
@@ -70,6 +78,7 @@ function normalizePackage(sourceId, file, pkg) {
 
   return {
     id,
+    language: languageOf(pkg, file),
     label: pkg.label || id,
     type: 'package',
     typeLabel: 'Package',

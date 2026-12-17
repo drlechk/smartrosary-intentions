@@ -8,6 +8,7 @@
   "items": [
     {
       "id": "duchowa-adopcja-de",
+      "language": "de",
       "label": "Deutsch · Geistige Adoption",
       "type": "intention",
       "typeLabel": "Single intention",
@@ -26,6 +27,7 @@
     },
     {
       "id": "duchowa-adopcja-en",
+      "language": "en",
       "label": "English · Spiritual Adoption",
       "type": "intention",
       "typeLabel": "Single intention",
@@ -44,6 +46,7 @@
     },
     {
       "id": "duchowa-adopcja-es",
+      "language": "es",
       "label": "Español · Adopción espiritual",
       "type": "intention",
       "typeLabel": "Single intention",
@@ -62,6 +65,7 @@
     },
     {
       "id": "duchowa-adopcja-fr",
+      "language": "fr",
       "label": "Français · Adoption spirituelle",
       "type": "intention",
       "typeLabel": "Single intention",
@@ -80,6 +84,7 @@
     },
     {
       "id": "duchowa-adopcja-it",
+      "language": "it",
       "label": "Italiano · Adozione spirituale",
       "type": "intention",
       "typeLabel": "Single intention",
@@ -98,6 +103,7 @@
     },
     {
       "id": "duchowa-adopcja-la",
+      "language": "la",
       "label": "Latina · Adoptio spiritalis",
       "type": "intention",
       "typeLabel": "Single intention",
@@ -116,6 +122,7 @@
     },
     {
       "id": "duchowa-adopcja",
+      "language": "pl",
       "label": "Polski · Duchowa Adopcja",
       "type": "intention",
       "typeLabel": "Single intention",
@@ -134,6 +141,7 @@
     },
     {
       "id": "duchowa-adopcja-pt",
+      "language": "pt",
       "label": "Português · Adoção espiritual",
       "type": "intention",
       "typeLabel": "Single intention",
@@ -152,6 +160,7 @@
     },
     {
       "id": "pmkdus-2025",
+      "language": "pl",
       "label": "Żywy Różaniec 2025 (PMK Düsseldorf)",
       "type": "package",
       "typeLabel": "Package",
@@ -225,6 +234,7 @@
     },
     {
       "id": "pmkdus-2026",
+      "language": "pl",
       "label": "Żywy Różaniec 2026 (PMK Düsseldorf)",
       "type": "package",
       "typeLabel": "Package",

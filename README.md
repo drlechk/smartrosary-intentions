@@ -85,3 +85,7 @@ prayer is distinct from the initial pledge. See the guidance from
 and the [Archdiocese of Przemyśl](https://przemyska.pl/duchowa-adopcja/kiedy-i-jak-przyjac/).
 Line breaks in the translations are measured with Montserrat at 16 px
 for the 240 px display. Keep the text scrollable on larger profiles too.
+
+### Language in the installer
+
+Set `language` on each single intention and package to a BCP 47 language tag such as `pl`, `de` or `la`. Group entries in each package by language. Run `node scripts/build-pages-data.mjs` to refresh `intentions-data.json`. The installer reads the published catalog at runtime and groups entries by this field. A new language needs no installer translation or filename convention.
