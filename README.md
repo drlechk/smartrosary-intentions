@@ -71,3 +71,17 @@ Edit the TypeScript in `src/` and run `npm run compile` to refresh the checked-i
 ## License and credits
 
 Credit **SmartRosary and its contributors**. Noncommercial forks and changes are permitted with attribution. See [LICENSE](LICENSE) and [third-party credits and dependencies](README-LICENSES.md).
+
+## Spiritual adoption
+
+The daily prayer is available as an optional single intention in Polish,
+German, English, French, Spanish, Italian, Portuguese and Latin. Pick just
+one language. The two Polish parish packages are independent.
+
+The Polish preset keeps its existing wording. The other seven texts are
+project translations of that preset, not official editions. The daily
+prayer is distinct from the initial pledge. See the guidance from
+[Jasna Góra](https://centrumzawierzenia.jasnagora.pl/dziela/duchowa-adopcja-dziecka-poczetego/)
+and the [Archdiocese of Przemyśl](https://przemyska.pl/duchowa-adopcja/kiedy-i-jak-przyjac/).
+Line breaks in the translations are measured with Montserrat at 16 px
+for the 240 px display. Keep the text scrollable on larger profiles too.

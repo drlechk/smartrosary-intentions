@@ -1,14 +1,122 @@
 {
   "summary": {
-    "items": 3,
-    "singles": 1,
+    "items": 10,
+    "singles": 8,
     "packages": 2,
-    "entries": 25
+    "entries": 32
   },
   "items": [
     {
+      "id": "duchowa-adopcja-de",
+      "label": "Deutsch · Geistige Adoption",
+      "type": "intention",
+      "typeLabel": "Single intention",
+      "source": "intentions/duchowa-adopcja-de.json",
+      "filename": "nvs-intentions-duchowa-adopcja-de.bin",
+      "format": "smartrosary-intention-v1",
+      "count": 1,
+      "countLabel": "1 intention",
+      "entries": [
+        {
+          "index": 1,
+          "title": "Geistige Adoption",
+          "desc": "Herr Jesus, auf die\nFürsprache deiner\nMutter Maria, die dich in\nLiebe geboren hat, und\ndes heiligen Josef, des\nMannes des Vertrauens,\nder nach deiner Geburt\nfür dich sorgte, bitte ich\ndich für das ungeborene\nKind, das ich geistig\nadoptiert habe und\ndessen Leben bedroht\nist. Schenke seinen Eltern\nLiebe und Mut, damit sie\nihrem Kind das Leben\nerhalten, das du selbst\nihm bestimmt hast.\nAmen."
+        }
+      ]
+    },
+    {
+      "id": "duchowa-adopcja-en",
+      "label": "English · Spiritual Adoption",
+      "type": "intention",
+      "typeLabel": "Single intention",
+      "source": "intentions/duchowa-adopcja-en.json",
+      "filename": "nvs-intentions-duchowa-adopcja-en.bin",
+      "format": "smartrosary-intention-v1",
+      "count": 1,
+      "countLabel": "1 intention",
+      "entries": [
+        {
+          "index": 1,
+          "title": "Spiritual Adoption",
+          "desc": "Lord Jesus,\nthrough the\nintercession of your\nMother Mary, who gave\nbirth to you with love,\nand of Saint Joseph, a\nman of trust who cared\nfor you after your birth, I\npray to you for the\nunborn child I have\nspiritually adopted,\nwhose life is in danger.\nPlease give the parents\nlove and courage to\npreserve the life you\nyourself have destined for\ntheir child. Amen."
+        }
+      ]
+    },
+    {
+      "id": "duchowa-adopcja-es",
+      "label": "Español · Adopción espiritual",
+      "type": "intention",
+      "typeLabel": "Single intention",
+      "source": "intentions/duchowa-adopcja-es.json",
+      "filename": "nvs-intentions-duchowa-adopcja-es.bin",
+      "format": "smartrosary-intention-v1",
+      "count": 1,
+      "countLabel": "1 intention",
+      "entries": [
+        {
+          "index": 1,
+          "title": "Adopción espiritual",
+          "desc": "Señor Jesús, por\nintercesión de tu\nMadre María, que te dio a\nluz con amor, y de san\nJosé, hombre de\nconfianza, que cuidó de ti\ndespués de tu\nnacimiento, te pido por\neste niño aún no nacido,\nal que he adoptado\nespiritualmente y cuya\nvida está en peligro. Da a\nsus padres amor y valor\npara que conserven la\nvida que tú mismo has\ndestinado a su hijo.\nAmén."
+        }
+      ]
+    },
+    {
+      "id": "duchowa-adopcja-fr",
+      "label": "Français · Adoption spirituelle",
+      "type": "intention",
+      "typeLabel": "Single intention",
+      "source": "intentions/duchowa-adopcja-fr.json",
+      "filename": "nvs-intentions-duchowa-adopcja-fr.bin",
+      "format": "smartrosary-intention-v1",
+      "count": 1,
+      "countLabel": "1 intention",
+      "entries": [
+        {
+          "index": 1,
+          "title": "Adoption spirituelle",
+          "desc": "Seigneur Jésus, par\nl’intercession de ta\nMère Marie, qui t’a mis au\nmonde avec amour, et de\nsaint Joseph, homme de\nconfiance, qui a pris soin\nde toi après ta naissance,\nje te prie pour cet enfant\nà naître que j’ai adopté\nspirituellement et dont la\nvie est menacée. Donne à\nses parents l’amour et le\ncourage de préserver la\nvie que tu as toi-même\ndestinée à leur enfant.\nAmen."
+        }
+      ]
+    },
+    {
+      "id": "duchowa-adopcja-it",
+      "label": "Italiano · Adozione spirituale",
+      "type": "intention",
+      "typeLabel": "Single intention",
+      "source": "intentions/duchowa-adopcja-it.json",
+      "filename": "nvs-intentions-duchowa-adopcja-it.bin",
+      "format": "smartrosary-intention-v1",
+      "count": 1,
+      "countLabel": "1 intention",
+      "entries": [
+        {
+          "index": 1,
+          "title": "Adozione spirituale",
+          "desc": "Signore Gesù, per\nintercessione di tua\nMadre Maria, che ti ha\ndato alla luce con amore,\ne di san Giuseppe, uomo\ndi fiducia, che si è preso\ncura di te dopo la tua\nnascita, ti prego per\nquesto bambino non\nancora nato, che ho\nadottato spiritualmente e\nla cui vita è in pericolo.\nDona ai genitori amore e\ncoraggio perché\ncustodiscano la vita che\ntu stesso hai destinato al\nloro bambino. Amen."
+        }
+      ]
+    },
+    {
+      "id": "duchowa-adopcja-la",
+      "label": "Latina · Adoptio spiritalis",
+      "type": "intention",
+      "typeLabel": "Single intention",
+      "source": "intentions/duchowa-adopcja-la.json",
+      "filename": "nvs-intentions-duchowa-adopcja-la.bin",
+      "format": "smartrosary-intention-v1",
+      "count": 1,
+      "countLabel": "1 intention",
+      "entries": [
+        {
+          "index": 1,
+          "title": "Adoptio spiritalis",
+          "desc": "Domine Iesu, per\nintercessionem Matris\ntuae Mariae, quae te cum\namore peperit, et sancti\nIoseph, viri fiduciae, qui\npost nativitatem tuam\ncuram tui gessit, te rogo\npro hoc infante nondum\nnato, quem spiritaliter\nadoptavi et cuius vita in\npericulo est. Da\nparentibus eius amorem\net fortitudinem, ut infanti\nsuo vitam servent quam\ntu ipse ei destinavisti.\nAmen."
+        }
+      ]
+    },
+    {
       "id": "duchowa-adopcja",
-      "label": "Duchowa Adopcja",
+      "label": "Polski · Duchowa Adopcja",
       "type": "intention",
       "typeLabel": "Single intention",
       "source": "intentions/duchowa-adopcja.json",
@@ -21,6 +129,24 @@
           "index": 1,
           "title": "Duchowa Adopcja",
           "desc": "Panie Jezu, za wstawien-\nnictwem Twojej Matki,\nMaryi, która urodziła Cię z\nmiłością, oraz za wstawien-\nnictwem św. Józefa, czło-\nwieka zawierzenia, który\nopiekował się Tobą po\nnarodzeniu, proszę Cię\nw intencji tego\nnienarodzonego dziecka,\nktóre duchowo adoptowa-\nłem, a które znajduje się w\nniebezpieczeństwie\nzagłady. Proszę, daj\nrodzicom miłość i\nodwagę, aby swoje\ndziecko pozostawili\nprzy życiu, które\nTy sam mu\nprzeznaczyłeś.\nAmen"
+        }
+      ]
+    },
+    {
+      "id": "duchowa-adopcja-pt",
+      "label": "Português · Adoção espiritual",
+      "type": "intention",
+      "typeLabel": "Single intention",
+      "source": "intentions/duchowa-adopcja-pt.json",
+      "filename": "nvs-intentions-duchowa-adopcja-pt.bin",
+      "format": "smartrosary-intention-v1",
+      "count": 1,
+      "countLabel": "1 intention",
+      "entries": [
+        {
+          "index": 1,
+          "title": "Adoção espiritual",
+          "desc": "Senhor Jesus, pela\nintercessão da tua\nMãe Maria, que te deu à\nluz com amor, e de São\nJosé, homem de\nconfiança, que cuidou de\nti depois do teu\nnascimento, peço-te por\nesta criança ainda por\nnascer, que adotei\nespiritualmente e cuja\nvida está em perigo. Dá\naos pais amor e coragem\npara preservarem a vida\nque tu próprio destinaste\nao seu filho. Ámen."
         }
       ]
     },
