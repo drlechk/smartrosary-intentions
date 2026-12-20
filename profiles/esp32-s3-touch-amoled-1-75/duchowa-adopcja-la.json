@@ -1,0 +1,18 @@
+{
+  "format": "smartrosary-intentions-v1",
+  "id": "duchowa-adopcja-la",
+  "language": "la",
+  "hardwareId": "esp32-s3-touch-amoled-1-75",
+  "label": "Latina · Adoptio spiritalis",
+  "filename": "nvs-intentions-duchowa-adopcja-la.bin",
+  "partitionSize": 20480,
+  "nvsVersion": 2,
+  "numIntentions": 1,
+  "iS": "Adoptio spiritalis",
+  "titles": [
+    "Adoptio spiritalis"
+  ],
+  "descs": [
+    "Domine Iesu, per\nintercessionem Matris\ntuae Mariae, quae te\ncum amore peperit,\net sancti Ioseph,\nviri fiduciae, qui post\nnativitatem tuam\ncuram tui gessit, te\nrogo pro hoc infante\nnondum nato, quem\nspiritaliter adoptavi et\ncuius vita in periculo\nest. Da parentibus\neius amorem\net fortitudinem,\nut infanti suo vitam\nservent quam tu ipse\nei destinavisti. Amen."
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "format": "smartrosary-intentions-v1",
+  "id": "duchowa-adopcja-de",
+  "language": "de",
+  "hardwareId": "esp32-s3-touch-amoled-1-75",
+  "label": "Deutsch · Geistige Adoption",
+  "filename": "nvs-intentions-duchowa-adopcja-de.bin",
+  "partitionSize": 20480,
+  "nvsVersion": 2,
+  "numIntentions": 1,
+  "iS": "Geistige Adoption",
+  "titles": [
+    "Geistige Adoption"
+  ],
+  "descs": [
+    "Herr Jesus, auf die\nFürsprache deiner\nMutter Maria, die dich\nin Liebe geboren hat,\nund des heiligen\nJosef, des Mannes des\nVertrauens, der nach\ndeiner Geburt für dich\nsorgte, bitte ich dich\nfür das ungeborene\nKind, das ich geistig\nadoptiert habe und\ndessen Leben bedroht\nist. Schenke seinen\nEltern Liebe und Mut,\ndamit sie ihrem Kind\ndas Leben erhalten,\ndas du selbst ihm\nbestimmt hast. Amen."
+  ]
+}

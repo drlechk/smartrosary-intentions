@@ -92,3 +92,25 @@ test('published catalog carries the language of each source', () => {
     assert.equal(item.language, Intl.getCanonicalLocales(source.language)[0]);
   }
 });
+
+import { displays, reader } from './reader.mjs';
+test('every downloadable profile preserves its source and fits the reader',()=>{
+ const {items}=JSON.parse(readFileSync('dist/intentions-data.json'));
+ for(const id of Object.keys(displays)){
+  const {limit,measure}=reader(id);
+  for(const item of items){
+   const pkg=JSON.parse(readFileSync('dist/profiles/'+id+'/'+item.id+'.json'));
+   assert.deepEqual(pkg.descs,item.layouts[id]);
+   assert.deepEqual(pkg.titles,item.entries.map(e=>e.title));
+   pkg.descs.forEach((text,i)=>{
+    const normalize=s=>s.replaceAll('-\n','').replaceAll('\n',' ');
+    assert.equal(normalize(text),normalize(item.entries[i].desc));
+    for(const line of text.split('\n')){
+     assert.ok(measure(line)<=limit-2,line);
+     if(item.language==='pl')assert.doesNotMatch(line,/ (?:[iawzou]|św\.)$/iu);
+     if(id.endsWith('portrait'))assert.ok(line.includes(' ')||text.length===line.length,line);
+    }
+   });
+  }
+ }
+});

@@ -1,0 +1,18 @@
+{
+  "format": "smartrosary-intentions-v1",
+  "id": "duchowa-adopcja-it",
+  "language": "it",
+  "hardwareId": "esp32-s3-touch-amoled-1-8-portrait",
+  "label": "Italiano · Adozione spirituale",
+  "filename": "nvs-intentions-duchowa-adopcja-it.bin",
+  "partitionSize": 20480,
+  "nvsVersion": 2,
+  "numIntentions": 1,
+  "iS": "Adozione spirituale",
+  "titles": [
+    "Adozione spirituale"
+  ],
+  "descs": [
+    "Signore Gesù,\nper intercessione\ndi tua Madre Maria,\nche ti ha dato alla\nluce con amore,\ne di san Giuseppe,\nuomo di fiducia, che si\nè preso cura di te dopo\nla tua nascita, ti prego\nper questo bambino\nnon ancora nato, che ho\nadottato spiritualmente\ne la cui vita è in pericolo.\nDona ai genitori amore\ne coraggio perché\ncustodiscano la vita che\ntu stesso hai destinato\nal loro bambino. Amen."
+  ]
+}

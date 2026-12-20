@@ -1,0 +1,18 @@
+{
+  "format": "smartrosary-intentions-v1",
+  "id": "duchowa-adopcja-en",
+  "language": "en",
+  "hardwareId": "esp32-01",
+  "label": "English · Spiritual Adoption",
+  "filename": "nvs-intentions-duchowa-adopcja-en.bin",
+  "partitionSize": 20480,
+  "nvsVersion": 2,
+  "numIntentions": 1,
+  "iS": "Spiritual Adoption",
+  "titles": [
+    "Spiritual Adoption"
+  ],
+  "descs": [
+    "Lord Jesus, through the\nintercession of your Mother\nMary, who gave birth to you\nwith love, and of Saint Joseph,\na man of trust who cared for\nyou after your birth, I pray\nto you for the unborn child\nI have spiritually adopted,\nwhose life is in danger.\nPlease give the parents love\nand courage to preserve the\nlife you yourself have destined\nfor their child. Amen."
+  ]
+}

@@ -1,4 +1,5 @@
 import { promises as fs } from 'node:fs';
+import {displays,reader} from './reader.mjs';
 import path from 'node:path';
 
 const repoRoot = path.resolve(new URL('..', import.meta.url).pathname);
@@ -105,6 +106,7 @@ async function copyPublicFiles() {
   await fs.mkdir(siteDir, { recursive: true });
   await copyFileIntoSite('index.html');
   await copyFileIntoSite('intentions-data.json');
+  await fs.cp(path.join(repoRoot,'profiles'),path.join(siteDir,'profiles'),{recursive:true});
 }
 
 async function build() {
@@ -120,6 +122,21 @@ async function build() {
   });
   const totalEntries = items.reduce((sum, item) => sum + item.count, 0);
 
+  for (const id of Object.keys(displays)) {
+    const layout = reader(id);
+    const dir = path.join(repoRoot,'profiles',id);
+    await fs.mkdir(dir,{recursive:true});
+    for (const item of items) {
+      if (!/^[a-z0-9-]+$/.test(item.id)) throw new Error('Invalid intention id');
+      const titles = item.entries.map(e=>e.title);
+      const descs = item.entries.map(e=>layout.format(e.desc,item.language));
+      (item.layouts ??= {})[id] = descs;
+      const pkg = {format:'smartrosary-intentions-v1',id:item.id,language:item.language,
+        hardwareId:id,label:item.label,filename:item.filename,partitionSize:20480,nvsVersion:2,
+        numIntentions:item.count,iS:titles.join('\n'),titles,descs};
+      await fs.writeFile(path.join(dir,item.id+'.json'),JSON.stringify(pkg,null,2)+'\n');
+    }
+  }
   const data = {
     summary: {
       items: items.length,

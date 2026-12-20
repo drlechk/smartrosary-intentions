@@ -1,0 +1,18 @@
+{
+  "format": "smartrosary-intentions-v1",
+  "id": "duchowa-adopcja",
+  "language": "pl",
+  "hardwareId": "esp32-s3-touch-amoled-1-8-landscape",
+  "label": "Polski · Duchowa Adopcja",
+  "filename": "nvs-intentions-duchowa-adopcja.bin",
+  "partitionSize": 20480,
+  "nvsVersion": 2,
+  "numIntentions": 1,
+  "iS": "Duchowa Adopcja",
+  "titles": [
+    "Duchowa Adopcja"
+  ],
+  "descs": [
+    "Panie Jezu, za\nwstawiennictwem Twojej\nMatki, Maryi, która urodziła\nCię z miłością, oraz za\nwstawiennictwem św. Józefa,\nczłowieka zawierzenia,\nktóry opiekował się\nTobą po narodzeniu,\nproszę Cię w intencji tego\nnienarodzonego dziecka,\nktóre duchowo adoptowałem,\na które znajduje się\nw niebezpieczeństwie zagłady.\nProszę, daj rodzicom miłość\ni odwagę, aby swoje dziecko\npozostawili przy życiu, które Ty\nsam mu przeznaczyłeś. Amen."
+  ]
+}

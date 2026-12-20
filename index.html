@@ -461,10 +461,20 @@
                 <select id="entrySelect"></select>
               </div>
             </div>
+            <div class="field" style="margin-bottom:1rem">
+              <label for="profile">Smart Rosary</label>
+              <select id="profile">
+                <option value="esp32-s3-touch-amoled-1-8-portrait">S3 AMOLED 1.8 · 368 × 448</option>
+                <option value="esp32-s3-touch-amoled-1-8-landscape">S3 AMOLED 1.8 · 448 × 368</option>
+                <option value="esp32-s3-touch-amoled-1-75">S3 AMOLED 1.75 · 466 × 466</option>
+                <option value="esp32-c3-01">ESP32-C3 · 240 × 240</option>
+                <option value="esp32-01">ESP32 · 240 × 240</option>
+              </select>
+            </div>
             <p class="body-text" id="entryDesc"></p>
             <div class="source">
               <span id="sourceFile"></span>
-              <span id="fileName"></span>
+              <a id="fileName" download></a>
             </div>
           </div>
         </div>
@@ -860,9 +870,13 @@
       const entry = item.entries[state.selectedEntry] || item.entries[0] || { title: '-', desc: '' };
       $('typeBadge').textContent = `${typeLabel(item.type)} · ${countLabel(item.count)}`;
       $('entryTitle').textContent = entry.title;
-      $('entryDesc').textContent = entry.desc;
+      const profile=$('profile').value;
+      $('entryDesc').textContent = item.layouts?.[profile]?.[state.selectedEntry] ?? entry.desc;
+      $('entryDesc').style.textAlign='center';
+      $('entryDesc').lang=item.language;
+      $('fileName').href='profiles/'+profile+'/'+encodeURIComponent(item.id)+'.json';
       $('sourceFile').textContent = `${t('source')}: ${item.source}`;
-      $('fileName').textContent = `${t('file')}: ${item.filename}`;
+      $('fileName').textContent = `${t('file')}: ${item.id}.json`;
     }
 
     function render() {
@@ -908,6 +922,7 @@
     $('typeFilter').addEventListener('change', render);
     $('search').addEventListener('input', render);
     $('itemSelect').addEventListener('change', (event) => setSelectedItem(event.target.value));
+    $('profile').addEventListener('change',render);
     $('entrySelect').addEventListener('change', (event) => {
       state.selectedEntry = Number(event.target.value) || 0;
       render();

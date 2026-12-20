@@ -1,0 +1,18 @@
+{
+  "format": "smartrosary-intentions-v1",
+  "id": "duchowa-adopcja-es",
+  "language": "es",
+  "hardwareId": "esp32-s3-touch-amoled-1-8-portrait",
+  "label": "Español · Adopción espiritual",
+  "filename": "nvs-intentions-duchowa-adopcja-es.bin",
+  "partitionSize": 20480,
+  "nvsVersion": 2,
+  "numIntentions": 1,
+  "iS": "Adopción espiritual",
+  "titles": [
+    "Adopción espiritual"
+  ],
+  "descs": [
+    "Señor Jesús, por\nintercesión de tu Madre\nMaría, que te dio a luz\ncon amor, y de san José,\nhombre de confianza,\nque cuidó de ti después\nde tu nacimiento,\nte pido por este\nniño aún no nacido,\nal que he adoptado\nespiritualmente y cuya\nvida está en peligro.\nDa a sus padres amor\ny valor para que\nconserven la vida que\ntú mismo has destinado\na su hijo. Amén."
+  ]
+}

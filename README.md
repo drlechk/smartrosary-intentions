@@ -89,3 +89,17 @@ for the 240 px display. Keep the text scrollable on larger profiles too.
 ### Language in the installer
 
 Set `language` on each single intention and package to a BCP 47 language tag such as `pl`, `de` or `la`. Group entries in each package by language. Run `node scripts/build-pages-data.mjs` to refresh `intentions-data.json`. The installer reads the published catalog at runtime and groups entries by this field. A new language needs no installer translation or filename convention.
+
+## Firmware 2.0 reader layouts
+
+Edit the plain texts in `intentions/` and `packages/`. Use newlines only for
+paragraphs. Run `node scripts/build-pages-data.mjs` to update the importable
+`profiles/<hardwareId>/<id>.json` packages and catalog together. Select
+`item.layouts[hardwareId]` for descriptions after detection. Fall back to the
+plain entries. Do not reflow edits. The small round devices share metrics.
+
+The reader widths are 184, 356, 317 and 397 px on 240, 466, portrait and
+landscape devices. The advances and pair adjustments in
+`scripts/font-widths.json` were measured with LVGL 8 using Montserrat 12
+on the small display and the corresponding Montserrat 16 on larger ones.
+Recheck them in Rosary Lab when changing DeviceMenu or the fonts.

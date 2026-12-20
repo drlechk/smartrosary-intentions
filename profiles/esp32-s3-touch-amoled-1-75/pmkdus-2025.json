@@ -1,0 +1,40 @@
+{
+  "format": "smartrosary-intentions-v1",
+  "id": "pmkdus-2025",
+  "language": "pl",
+  "hardwareId": "esp32-s3-touch-amoled-1-75",
+  "label": "Żywy Różaniec 2025 (PMK Düsseldorf)",
+  "filename": "nvs-intentions-pmkdus-2025.bin",
+  "partitionSize": 20480,
+  "nvsVersion": 2,
+  "numIntentions": 12,
+  "iS": "Styczeń 2025\nLuty 2025\nMarzec 2025\nKwiecień 2025\nMaj 2025\nCzerwiec 2025\nLipiec 2025\nSierpień 2025\nWrzesień 2025\nPaździernik 2025\nListopad 2025\nGrudzień 2025",
+  "titles": [
+    "Styczeń 2025",
+    "Luty 2025",
+    "Marzec 2025",
+    "Kwiecień 2025",
+    "Maj 2025",
+    "Czerwiec 2025",
+    "Lipiec 2025",
+    "Sierpień 2025",
+    "Wrzesień 2025",
+    "Październik 2025",
+    "Listopad 2025",
+    "Grudzień 2025"
+  ],
+  "descs": [
+    "Módlmy się,\naby zawsze\nszanowano niezbędne\nw budowaniu\nlepszego świata\nprawo migrantów,\nuchodźców i osób\ndotkniętych wojną\ndo edukacji.",
+    "Módlmy się,\naby wspólnota\nkościelna wspo-\nmagała pragnienia\nmłodych ludzi\nczujących powołanie\ndo służenia\nmisji Chrystusa\nw życiu kapłańskim\ni zakonnym.",
+    "Módlmy się,\naby rodziny\nrozbite znalazły\nuzdrowienie swoich\nran w przebaczeniu,\nodkrywając na nowo\nwzajemne bogactwo\nnawet w dzielących\nje różnicach.",
+    "Módlmy się,\naby korzystanie\nz nowych technologii\nnie zastępowało\nrelacji międzyludz-\nkich, szanowało\ngodność człowieka\ni pomagało stawić\nczoła kryzysom\nnaszych czasów.",
+    "Módlmy się, aby\nprzez pracę każdy\nczłowiek mógł znaleźć\nspełnienie, rodziny\n– godne wsparcie,\na społeczeństwo stało\nsię bardziej ludzkie.",
+    "Módlmy się,\naby każdy z nas\nznalazł pocieszenie\nw osobistej relacji\nz Jezusem i od\nJego serca uczył\nsię współczucia\ndla świata.",
+    "Módlmy się, abyśmy\ncoraz bardziej posiedli\numiejętność roze-\nznania, umiejętność\nwybierania dróg\nżycia i odrzucania\nwszystkiego, co\noddziela nas od\nChrystusa i Ewangelii.",
+    "Módlmy się,\naby społeczeństwa,\nw których współżycie\nmiędzy ludźmi\nwydaje się być\ntrudne, nie ulegały\npokusom konfliktów\netnicznych, religijnych\nlub ideologicznych.",
+    "Módlmy się, abyśmy,\nnatchnieni przez\nŚwiętego Franciszka,\ndoświadczyli wza-\njemnej więzi ze\nwszystkimi stworze-\nniami, kochanymi\nprzez Boga\ni godnymi szacunku.",
+    "Módlmy się, aby\nwierzący z różnych\ntradycji religij-\nnych współpracowali\nw obronie i promocji\npokoju, sprawie-\ndliwości i ludz-\nkiego braterstwa.",
+    "Módlmy się,\naby osoby, które\npróbowały popełnić\nsamobójstwo, znalazły\nwsparcie, pomoc\ni miłość, których\npotrzebują, aby\nw swojej społeczności\notworzyły się na\npiękno życia.",
+    "Módlmy się,\naby chrześcijanie\nżyjący na terenach\nogarniętych wojną\ni konfliktem,\nszczególnie na\nBliskim Wschodzie,\nbyli nasionami\npokoju, pojednania\ni nadziei."
+  ]
+}

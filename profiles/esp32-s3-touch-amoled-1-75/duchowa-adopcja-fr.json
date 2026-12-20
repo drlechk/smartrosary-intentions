@@ -1,0 +1,18 @@
+{
+  "format": "smartrosary-intentions-v1",
+  "id": "duchowa-adopcja-fr",
+  "language": "fr",
+  "hardwareId": "esp32-s3-touch-amoled-1-75",
+  "label": "Français · Adoption spirituelle",
+  "filename": "nvs-intentions-duchowa-adopcja-fr.bin",
+  "partitionSize": 20480,
+  "nvsVersion": 2,
+  "numIntentions": 1,
+  "iS": "Adoption spirituelle",
+  "titles": [
+    "Adoption spirituelle"
+  ],
+  "descs": [
+    "Seigneur Jésus,\npar l’intercession\nde ta Mère Marie,\nqui t’a mis au monde\navec amour, et de\nsaint Joseph, homme\nde confiance, qui a\npris soin de toi après\nta naissance, je te\nprie pour cet enfant à\nnaître que j’ai adopté\nspirituellement et\ndont la vie est\nmenacée. Donne à\nses parents l’amour\net le courage de\npréserver la vie que tu\nas toi-même destinée\nà leur enfant. Amen."
+  ]
+}
