@@ -475,6 +475,7 @@
             <p class="body-text" id="entryDesc"></p>
             <div class="source">
               <span id="sourceFile"></span>
+              <a id="originalText" target="_blank" rel="noopener noreferrer" hidden></a>
               <a id="fileName" download></a>
             </div>
           </div>
@@ -877,6 +878,14 @@
       $('entryDesc').lang=item.language;
       $('fileName').href='profiles/'+profile+'/'+encodeURIComponent(item.id)+'.json';
       $('sourceFile').textContent = `${t('source')}: ${item.source}`;
+      const original = $('originalText');
+      original.hidden = true;
+      original.removeAttribute('href');
+      if (typeof item.sourceUrl === 'string' && /^https:\/\/www\.popesprayer\.va\/wp-content\/uploads\/\d{4}\/\d{2}\/[\w-]+\.pdf$/.test(item.sourceUrl)) {
+        original.href = item.sourceUrl;
+        original.textContent = t('source') + ' · popesprayer.va (PDF) ↗';
+        original.hidden = false;
+      }
       $('fileName').textContent = `${t('file')}: ${item.id}.json`;
     }
 

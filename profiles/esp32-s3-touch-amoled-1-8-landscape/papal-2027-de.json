@@ -4,6 +4,7 @@
   "language": "de",
   "hardwareId": "esp32-s3-touch-amoled-1-8-landscape",
   "label": "Deutsch · Gebetsanliegen des Papstes 2027",
+  "sourceUrl": "https://www.popesprayer.va/wp-content/uploads/2026/02/DE-GEBETSANLIEGEN-DES-HEILIGEN-VATERS-FUR-2027.pdf",
   "filename": "nvs-intentions-papal-2027-de.bin",
   "partitionSize": 20480,
   "nvsVersion": 2,

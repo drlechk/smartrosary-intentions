@@ -67,6 +67,10 @@ function normalizeSingle(sourceId, file, item) {
 }
 
 function normalizePackage(sourceId, file, pkg) {
+  if (pkg.sourceUrl !== undefined &&
+      (typeof pkg.sourceUrl !== 'string' || !/^https:\/\/www\.popesprayer\.va\/wp-content\/uploads\/\d{4}\/\d{2}\/[\w-]+\.pdf$/.test(pkg.sourceUrl))) {
+    throw new Error('Invalid original PDF URL in ' + file);
+  }
   const id = pkg.id || sourceId;
   const titles = Array.isArray(pkg.titles) ? pkg.titles.map((v) => String(v ?? '')) : [];
   const descs = Array.isArray(pkg.descs) ? pkg.descs.map((v) => String(v ?? '')) : [];
@@ -81,6 +85,7 @@ function normalizePackage(sourceId, file, pkg) {
     id,
     language: languageOf(pkg, file),
     label: pkg.label || id,
+    sourceUrl: pkg.sourceUrl,
     type: 'package',
     typeLabel: 'Package',
     source: file,
@@ -132,7 +137,7 @@ async function build() {
       const descs = item.entries.map(e=>layout.format(e.desc,item.language));
       (item.layouts ??= {})[id] = descs;
       const pkg = {format:'smartrosary-intentions-v1',id:item.id,language:item.language,
-        hardwareId:id,label:item.label,filename:item.filename,partitionSize:20480,nvsVersion:2,
+        hardwareId:id,label:item.label,sourceUrl:item.sourceUrl,filename:item.filename,partitionSize:20480,nvsVersion:2,
         numIntentions:item.count,iS:titles.join('\n'),titles,descs};
       await fs.writeFile(path.join(dir,item.id+'.json'),JSON.stringify(pkg,null,2)+'\n');
     }

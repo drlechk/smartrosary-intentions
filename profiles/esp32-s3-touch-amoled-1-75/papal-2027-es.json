@@ -4,6 +4,7 @@
   "language": "es",
   "hardwareId": "esp32-s3-touch-amoled-1-75",
   "label": "Español · Intenciones de oración del Papa 2027",
+  "sourceUrl": "https://www.popesprayer.va/wp-content/uploads/2026/01/ESP-INTENCIONES-PAPA-LEON-XIV-1.pdf",
   "filename": "nvs-intentions-papal-2027-es.bin",
   "partitionSize": 20480,
   "nvsVersion": 2,

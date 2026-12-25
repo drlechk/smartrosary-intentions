@@ -4,6 +4,7 @@
   "language": "fr",
   "hardwareId": "esp32-01",
   "label": "Français · Intentions de prière du Pape 2027",
+  "sourceUrl": "https://www.popesprayer.va/wp-content/uploads/2026/01/FR-INTENTIONS-2027-PAPE-LEON-XIV-2027.pdf",
   "filename": "nvs-intentions-papal-2027-fr.bin",
   "partitionSize": 20480,
   "nvsVersion": 2,

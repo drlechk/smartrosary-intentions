@@ -100,6 +100,7 @@ test('every downloadable profile preserves its source and fits the reader',()=>{
   const {limit,measure}=reader(id);
   for(const item of items){
    const pkg=JSON.parse(readFileSync('dist/profiles/'+id+'/'+item.id+'.json'));
+   assert.equal(pkg.sourceUrl,item.sourceUrl);
    assert.deepEqual(pkg.descs,item.layouts[id]);
    assert.deepEqual(pkg.titles,item.entries.map(e=>e.title));
    pkg.descs.forEach((text,i)=>{
@@ -127,11 +128,15 @@ test('2027 papal editions pair each localized month with its heading and prayer'
   const { items } = JSON.parse(readFileSync('dist/intentions-data.json'));
   const editions = items.filter(item => item.id.startsWith('papal-2027-'));
   assert.deepEqual(editions.map(item => item.language).sort(), ['de','en','es','fr','it','pl','pt']);
-  for (const { id, language, type, count, entries, source } of editions) {
+  assert.equal(new Set(editions.map(item => item.sourceUrl)).size, 7);
+  for (const { id, language, type, count, entries, source, sourceUrl } of editions) {
+    assert.match(sourceUrl, /^https:\/\/www\.popesprayer\.va\/wp-content\/uploads\/\d{4}\/\d{2}\/[\w-]+\.pdf$/);
+    assert.ok(sourceUrl.split('/').pop().toLowerCase().startsWith(language));
     assert.equal(id, 'papal-2027-' + language);
     assert.equal(type, 'package');
     assert.equal(count, 12);
     const pkg = JSON.parse(readFileSync(source));
+    assert.equal(sourceUrl, pkg.sourceUrl);
     const month = new Intl.DateTimeFormat(language, { month: 'long', timeZone: 'UTC' });
     const titles = Array.from({length: 12}, (_, i) => {
       const name = month.format(Date.UTC(2027, i, 1));

@@ -36,6 +36,12 @@ published these annual sheets for 2027 (checked 25 December 2026).
 - [Polski](https://www.popesprayer.va/wp-content/uploads/2026/02/PL-INTENCJE-PAPIESKIE-2027.pdf)
 - [Português](https://www.popesprayer.va/wp-content/uploads/2026/01/PT-INTENCOES-DE-ORACAO-DO-SANTO-PADRE_2027.pdf)
 
+Open the PDF beside the package preview to check the original text.
+The optional `sourceUrl` travels with the catalog entry and each downloadable
+profile. It points directly to the language-specific annual sheet. The
+`source` field still identifies the repository file. Neither field is
+written to the device.
+
 The network lists no Latin edition for 2027. Do not substitute a translation.
 When checking the Italian sheet, compare the rendered page because its
 text layer misreads some ligatures. The device profiles add line breaks

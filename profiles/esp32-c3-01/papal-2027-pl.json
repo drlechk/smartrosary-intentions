@@ -4,6 +4,7 @@
   "language": "pl",
   "hardwareId": "esp32-c3-01",
   "label": "Polski · Papieskie intencje modlitewne 2027",
+  "sourceUrl": "https://www.popesprayer.va/wp-content/uploads/2026/02/PL-INTENCJE-PAPIESKIE-2027.pdf",
   "filename": "nvs-intentions-papal-2027-pl.bin",
   "partitionSize": 20480,
   "nvsVersion": 2,
