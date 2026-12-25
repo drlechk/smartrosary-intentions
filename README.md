@@ -23,7 +23,8 @@ The Smart Rosary logo opens the [product home page](https://drlechk.github.io/sm
 Select one of the seven `papal-2027-<language>` packages. Each contains
 January through December in order. The month and year identify the slot.
 The first paragraph contains the published heading and the second the
-prayer. Set dates separately in the planner.
+prayer. When loading a package, accept the calendar dates or skip them
+and set dates manually in the planner.
 
 The [Pope’s Worldwide Prayer Network](https://www.popesprayer.va/pray/)
 published these annual sheets for 2027 (checked 25 December 2026).
