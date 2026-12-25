@@ -132,3 +132,10 @@ landscape devices. The advances and pair adjustments in
 `scripts/font-widths.json` were measured with LVGL 8 using Montserrat 12
 on the small display and the corresponding Montserrat 16 on larger ones.
 Recheck them in Rosary Lab when changing DeviceMenu or the fonts.
+
+### Calendar months
+
+An optional `months` array on a package lists one distinct `YYYY-MM` per entry in storage order (2020–2099).
+The catalog, profiles and manifests retain this array. Clients ask before applying UTC calendar
+months from the first day at 00:00 through the final day at 23:59:59 inclusive.
+Keep mystery and decade unassigned. Without metadata never infer dates from titles or list length.

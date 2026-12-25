@@ -8,6 +8,7 @@
   "partitionSize": 20480,
   "nvsVersion": 2,
   "numIntentions": 12,
+  "months": ["2027-01", "2027-02", "2027-03", "2027-04", "2027-05", "2027-06", "2027-07", "2027-08", "2027-09", "2027-10", "2027-11", "2027-12"],
   "iS": "Januar 2027\nFebruar 2027\nMärz 2027\nApril 2027\nMai 2027\nJuni 2027\nJuli 2027\nAugust 2027\nSeptember 2027\nOktober 2027\nNovember 2027\nDezember 2027",
   "titles": [
     "Januar 2027",

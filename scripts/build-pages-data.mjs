@@ -75,6 +75,11 @@ function normalizePackage(sourceId, file, pkg) {
   const titles = Array.isArray(pkg.titles) ? pkg.titles.map((v) => String(v ?? '')) : [];
   const descs = Array.isArray(pkg.descs) ? pkg.descs.map((v) => String(v ?? '')) : [];
   const count = Math.max(Number(pkg.numIntentions) || 0, titles.length, descs.length);
+  if (pkg.months !== undefined && (!Array.isArray(pkg.months) || pkg.months.length !== count ||
+      new Set(pkg.months).size !== count ||
+      pkg.months.some(m => typeof m !== 'string' || !/^20[2-9]\d-(0[1-9]|1[0-2])$/.test(m)))) {
+    throw new Error('Expected one distinct YYYY-MM per entry in ' + file);
+  }
   const entries = Array.from({ length: count }, (_, i) => ({
     index: i + 1,
     title: titles[i] || `Intention ${i + 1}`,
@@ -86,6 +91,7 @@ function normalizePackage(sourceId, file, pkg) {
     language: languageOf(pkg, file),
     label: pkg.label || id,
     sourceUrl: pkg.sourceUrl,
+    months: pkg.months,
     type: 'package',
     typeLabel: 'Package',
     source: file,
@@ -137,7 +143,7 @@ async function build() {
       const descs = item.entries.map(e=>layout.format(e.desc,item.language));
       (item.layouts ??= {})[id] = descs;
       const pkg = {format:'smartrosary-intentions-v1',id:item.id,language:item.language,
-        hardwareId:id,label:item.label,sourceUrl:item.sourceUrl,filename:item.filename,partitionSize:20480,nvsVersion:2,
+        hardwareId:id,label:item.label,sourceUrl:item.sourceUrl,months:item.months,filename:item.filename,partitionSize:20480,nvsVersion:2,
         numIntentions:item.count,iS:titles.join('\n'),titles,descs};
       await fs.writeFile(path.join(dir,item.id+'.json'),JSON.stringify(pkg,null,2)+'\n');
     }

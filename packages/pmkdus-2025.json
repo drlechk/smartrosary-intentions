@@ -7,6 +7,7 @@
   "partitionSize": 20480,
   "nvsVersion": 2,
   "numIntentions": 12,
+  "months": ["2025-01", "2025-02", "2025-03", "2025-04", "2025-05", "2025-06", "2025-07", "2025-08", "2025-09", "2025-10", "2025-11", "2025-12"],
   "iS": "Styczeń 2025\nLuty 2025\nMarzec 2025\nKwiecień 2025\nMaj 2025\nCzerwiec 2025\nLipiec 2025\nSierpień 2025\nWrzesień 2025\nPaździernik 2025\nListopad 2025\nGrudzień 2025",
   "titles": [
     "Styczeń 2025",
