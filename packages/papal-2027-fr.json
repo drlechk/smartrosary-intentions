@@ -1,0 +1,39 @@
+{
+  "format": "smartrosary-intentions-v1",
+  "language": "fr",
+  "id": "papal-2027-fr",
+  "label": "Français · Intentions de prière du Pape 2027",
+  "filename": "nvs-intentions-papal-2027-fr.bin",
+  "partitionSize": 20480,
+  "nvsVersion": 2,
+  "numIntentions": 12,
+  "iS": "Janvier 2027\nFévrier 2027\nMars 2027\nAvril 2027\nMai 2027\nJuin 2027\nJuillet 2027\nAoût 2027\nSeptembre 2027\nOctobre 2027\nNovembre 2027\nDécembre 2027",
+  "titles": [
+    "Janvier 2027",
+    "Février 2027",
+    "Mars 2027",
+    "Avril 2027",
+    "Mai 2027",
+    "Juin 2027",
+    "Juillet 2027",
+    "Août 2027",
+    "Septembre 2027",
+    "Octobre 2027",
+    "Novembre 2027",
+    "Décembre 2027"
+  ],
+  "descs": [
+    "Pour la découverte de la force de la prière.\nPrions pour que dans l’Église, nous découvrions la puissance de la prière, cette rencontre personnelle avec le Seigneur qui transforme notre cœur et le monde.",
+    "Pour le soutien des personnes qui prennent soin des autres.\nPrions pour tous ceux qui veillent à la santé des personnes, afin qu’ils reçoivent le soutien nécessaire et puissent ainsi avec patience, sagesse et force, ouvrir des chemins d’espérance et de guérison intérieure.",
+    "Pour le respect de la dignité de la vie humaine.\nFace à une culture centrée sur la productivité et l’immédiateté, prions pour que chacun de nous puisse découvrir et valoriser la dignité de chaque personne.",
+    "Pour l’art, un don qui humanise.\nPrions pour que l’art soit accueilli comme un véritable don qui nous humanise, élève notre esprit et nous aide à contempler la beauté de Dieu au sein de la création.",
+    "Pour des opportunités de travail pour tous.\nPrions pour que le développement technologique ouvre de nouveaux chemins de travail qui préservent la dignité des personnes et que la collaboration entre les générations renforce un avenir où chacun puisse offrir ses talents au service du bien commun.",
+    "Pour un bon usage de l’intelligence artificielle.\nPrions pour que le développement de l’intelligence artificielle soit toujours au service de la dignité humaine et que nous sachions l’utiliser avec sagesse.",
+    "Pour les grands-parents et les personnes âgées.\nPrions pour que, dans l’Église, nous sachions valoriser le trésor de foi et de sagesse que nous offrent les grands-parents et les anciens, et que nous apprenions de leur expérience.",
+    "Pour la vocation des jeunes.\nPrions pour que les jeunes, en recherche de leur propre vocation, reconnaissent en Jésus-Christ un compagnon de route, à qui ils peuvent ouvrir leur cœur.",
+    "Pour une conversion écologique intégrale.\nPrions pour que nous apprenions à vivre une relation nouvelle avec la création, en la protégeant et en trouvant, dans la contemplation de l’œuvre de Dieu, un chemin vers une vie plus harmonieuse et source de gratitude.",
+    "Pour les communautés chrétiennes.\nPrions pour que chaque paroisse, communauté ou groupe chrétien soit un centre de rayonnement missionnaire formant de nouveaux disciples au service de l’Évangile.",
+    "Pour l’intégration des migrants.\nPrions pour que les migrants et les personnes déplacées soient accompagnés et consolés par la Sainte Famille, dans leur propre chemin de déracinement ; qu’ils trouvent des communautés qui les accueillent avec dignité et solidarité pour une véritable intégration.",
+    "Pour la vocation chrétienne de la famille.\nPrions pour que les familles chrétiennes soient des témoins vivants de l’Évangile dans la société, en apprenant toujours davantage à cultiver la foi, l’espérance et l’amour."
+  ]
+}

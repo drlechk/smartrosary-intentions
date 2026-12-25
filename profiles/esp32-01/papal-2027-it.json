@@ -1,0 +1,40 @@
+{
+  "format": "smartrosary-intentions-v1",
+  "id": "papal-2027-it",
+  "language": "it",
+  "hardwareId": "esp32-01",
+  "label": "Italiano · Intenzioni di preghiera del Papa 2027",
+  "filename": "nvs-intentions-papal-2027-it.bin",
+  "partitionSize": 20480,
+  "nvsVersion": 2,
+  "numIntentions": 12,
+  "iS": "Gennaio 2027\nFebbraio 2027\nMarzo 2027\nAprile 2027\nMaggio 2027\nGiugno 2027\nLuglio 2027\nAgosto 2027\nSettembre 2027\nOttobre 2027\nNovembre 2027\nDicembre 2027",
+  "titles": [
+    "Gennaio 2027",
+    "Febbraio 2027",
+    "Marzo 2027",
+    "Aprile 2027",
+    "Maggio 2027",
+    "Giugno 2027",
+    "Luglio 2027",
+    "Agosto 2027",
+    "Settembre 2027",
+    "Ottobre 2027",
+    "Novembre 2027",
+    "Dicembre 2027"
+  ],
+  "descs": [
+    "Per la scoperta della\nforza della preghiera.\nPreghiamo affinché tutti noi,\nnella Chiesa, scopriamo il\npotere della preghiera come\nincontro personale con il\nSignore, che trasforma il\nnostro cuore e il mondo.",
+    "Per la cura di chi si prende\ncura degli altri.\nPreghiamo per coloro che\nsi prendono cura della\nsalute integrale degli altri:\nperché ricevano il sostegno\nnecessario e possano, con\npazienza, saggezza e forza,\naprire cammini di guarigione\ninteriore e di speranza.",
+    "Per il rispetto della dignità\ndella vita umana.\nPreghiamo affinché,\ndi fronte a una cultura\ncentrata sulla produttività\ne sull’immediatezza,\nsappiamo riconoscere e\nvalorizzare la dignità unica di\nogni persona: sia la nostra,\nsia quella degli altri.",
+    "Per l'arte, dono che umanizza.\nPreghiamo affinché l’arte\nsia accolta come un vero\ndono che ci rende più umani,\neleva il nostro spirito e ci aiuta\na contemplare la bellezza\ndi Dio nella creazione.",
+    "Per le opportunità\nlavorative per tutti.\nPreghiamo affinché lo\nsviluppo tecnologico apra\ncammini di lavoro dignitoso\ne la collaborazione tra le\ngenerazioni renda possibile\nun futuro in cui ogni persona\npossa offrire i propri talenti al\nservizio del bene comune.",
+    "Per un buon uso\ndell'intelligenza artificiale.\nPreghiamo perché lo\nsviluppo dell'intelligenza\nartificiale sia sempre al\nservizio della dignità umana,\ne perché sappiamo\nusarla con saggezza.",
+    "Per i nonni e gli anziani.\nPreghiamo affinché tutti noi,\nmembri della Chiesa,\nsappiamo valorizzare il tesoro\ndi fede e di saggezza che i\nnonni e gli anziani ci offrono\ne siamo disponibili a imparare\ndalla loro esperienza.",
+    "Per la vocazione dei giovani.\nPreghiamo affinché i giovani,\nnella ricerca della propria\nvocazione, riconoscano in\nGesù Cristo il compagno\ndi cammino al quale\npossono aprire il cuore.",
+    "Per una conversione\necologica integrale.\nPreghiamo affinché\nimpariamo a vivere un nuovo\nrapporto con la creazione,\nproteggendola con\ngiustizia e trovando nella\ncontemplazione del creato il\ncammino verso una vita più\narmoniosa e riconoscente.",
+    "Per le comunità cristiane.\nPreghiamo affinché ogni\nparrocchia, comunità o\ngruppo cristiano sia un centro\ndi irradiazione missionaria\nche formi nuovi discepoli\nal servizio del Vangelo.",
+    "Per l'integrazione\ndei migranti.\nPreghiamo affinché i migranti\ne gli sfollati, accompagnati\ne consolati dalla Sacra\nFamiglia nel loro cammino\ndi sradicamento, trovino\ncomunità che li accolgano\ncon dignità, solidarietà e\nautentica integrazione.",
+    "Per la vocazione cristiana\ndella famiglia.\nPreghiamo affinché le\nfamiglie cristiane siano\ntestimoni viventi del Vangelo\nnella società, imparando\nsempre più a essere dei\nfocolari in cui si alimentano la\nfede, la speranza e l'amore."
+  ]
+}

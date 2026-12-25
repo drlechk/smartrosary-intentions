@@ -1,0 +1,39 @@
+{
+  "format": "smartrosary-intentions-v1",
+  "language": "pl",
+  "id": "papal-2027-pl",
+  "label": "Polski · Papieskie intencje modlitewne 2027",
+  "filename": "nvs-intentions-papal-2027-pl.bin",
+  "partitionSize": 20480,
+  "nvsVersion": 2,
+  "numIntentions": 12,
+  "iS": "Styczeń 2027\nLuty 2027\nMarzec 2027\nKwiecień 2027\nMaj 2027\nCzerwiec 2027\nLipiec 2027\nSierpień 2027\nWrzesień 2027\nPaździernik 2027\nListopad 2027\nGrudzień 2027",
+  "titles": [
+    "Styczeń 2027",
+    "Luty 2027",
+    "Marzec 2027",
+    "Kwiecień 2027",
+    "Maj 2027",
+    "Czerwiec 2027",
+    "Lipiec 2027",
+    "Sierpień 2027",
+    "Wrzesień 2027",
+    "Październik 2027",
+    "Listopad 2027",
+    "Grudzień 2027"
+  ],
+  "descs": [
+    "O odkrycie mocy modlitwy.\nMódlmy się, aby wszyscy w Kościele odkryli moc modlitwy jako osobistego spotkania z Panem, które przemienia nasze serca i świat.",
+    "Aby ci, którzy troszczą się o innych, doświadczali troski.\nMódlmy się, aby ci, którzy troszczą się o integralne zdrowie innych, otrzymywali potrzebne wsparcie oraz aby z cierpliwością, mądrością i męstwem otwierali drogi wewnętrznego uzdrowienia i nadziei.",
+    "O poszanowanie godności życia ludzkiego.\nMódlmy się, abyśmy – w kulturze skoncentrowanej na wydajności i natychmiastowych rezultatach – byli zdolni odkrywać i doceniać niepowtarzalną godność każdej osoby – zarówno własną, jak i innych.",
+    "Aby sztuka była darem, który uczłowiecza.\nMódlmy się, aby sztuka była postrzegana jako prawdziwy dar, który nas uczłowiecza, podnosi ducha i pomaga kontemplować piękno Boga w stworzeniu.",
+    "O możliwości zatrudnienia dla wszystkich.\nMódlmy się, aby rozwój technologiczny sprzyjał tworzeniu godziwych miejsc pracy oraz aby współpraca międzypokoleniowa prowadziła ku przyszłości, w której każdy może oddać swoje talenty na służbę dobru wspólnemu.",
+    "O dobre korzystanie ze sztucznej inteligencji.\nMódlmy się, aby sztuczna inteligencja była zawsze rozwijana w służbie godności osoby ludzkiej oraz abyśmy potrafili mądrze z niej korzystać.",
+    "Za dziadków i osoby starsze.\nMódlmy się, aby członkowie Kościoła zawsze doceniali skarb wiary i mądrości przekazywany przez dziadków i osoby starsze oraz by byli gotowi uczyć się z ich doświadczenia.",
+    "O powołania wśród ludzi młodych.\nMódlmy się, aby młodzi, poszukujący własnego powołania, rozpoznawali w Jezusie Chrystusie Towarzysza drogi, przed którym mogą otworzyć swoje serca.",
+    "O integralne nawrócenie ekologiczne.\nMódlmy się, abyśmy uczyli się żyć w nowej relacji ze stworzeniem, chroniąc je w duchu sprawiedliwości oraz abyśmy w kontemplowaniu stworzenia odnajdywali drogę ku życiu bardziej harmonijnemu i pełnemu wdzięczności.",
+    "Za wspólnoty chrześcijańskie.\nMódlmy się, aby każda parafia, wspólnota czy grupa chrześcijańska była ośrodkiem misyjnego dynamizmu, formującym nowych uczniów w służbie Ewangelii.",
+    "O integrację migrantów.\nMódlmy się, aby migranci i osoby przesiedlone – prowadzeni i umacniani przez Świętą Rodzinę na drodze doświadczenia wykorzenienia – znajdowali wspólnoty, które przyjmą ich z godnością, w duchu solidarności i prawdziwej integracji.",
+    "O chrześcijańskie powołanie rodziny.\nMódlmy się, aby rodziny chrześcijańskie były żywymi świadkami Ewangelii w społeczeństwie oraz aby coraz pełniej uczyły się być ogniskami, w których pielęgnuje się wiarę, nadzieję i miłość."
+  ]
+}

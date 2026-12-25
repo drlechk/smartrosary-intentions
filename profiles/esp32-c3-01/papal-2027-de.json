@@ -1,0 +1,40 @@
+{
+  "format": "smartrosary-intentions-v1",
+  "id": "papal-2027-de",
+  "language": "de",
+  "hardwareId": "esp32-c3-01",
+  "label": "Deutsch · Gebetsanliegen des Papstes 2027",
+  "filename": "nvs-intentions-papal-2027-de.bin",
+  "partitionSize": 20480,
+  "nvsVersion": 2,
+  "numIntentions": 12,
+  "iS": "Januar 2027\nFebruar 2027\nMärz 2027\nApril 2027\nMai 2027\nJuni 2027\nJuli 2027\nAugust 2027\nSeptember 2027\nOktober 2027\nNovember 2027\nDezember 2027",
+  "titles": [
+    "Januar 2027",
+    "Februar 2027",
+    "März 2027",
+    "April 2027",
+    "Mai 2027",
+    "Juni 2027",
+    "Juli 2027",
+    "August 2027",
+    "September 2027",
+    "Oktober 2027",
+    "November 2027",
+    "Dezember 2027"
+  ],
+  "descs": [
+    "Für die Entdeckung der\nKraft des Gebetes\nBeten wir, dass alle in der\nKirche die Kraft des Gebetes\nals persönliche Begegnung\nmit dem Herrn entdecken,\ndie unsere Herzen und\ndie Welt verwandelt.",
+    "Für die Sorge um die in\nder Pflege Tätigen\nBeten wir für jene,\ndie sich um die ganzheitliche\nGesundheit anderer sorgen,\ndass sie die nötige\nUnterstützung erhalten und\nmit Geduld, Weisheit und\nStärke Wege der inneren\nHeilung und der Hoffnung\nzu öffnen vermögen.",
+    "Für den Respekt der Würde\ndes menschlichen Lebens\nBeten wir, dass wir angesichts\neiner auf Produktivität\nund schnelle Ergebnisse\nausgerichteten Kultur fähig\nsein mögen, die einzigartige\nWürde jeder Person zu\nentdecken und zu schätzen,\nsowohl unserer wie auch\nder der Anderen.",
+    "Für die Kunst als menschlich\nmachendes Geschenk\nBeten wir, dass die Kunst\nals ein wahres Geschenk\nempfangen wird, das uns\nmenschlicher macht, unseren\nGeist erhebt und uns hilft,\ndie Schönheit Gottes in der\nSchöpfung zu betrachten.",
+    "Für Arbeitsgelegenheiten\nfür alle\nBeten wir, dass die\ntechnologische Entwicklung\nWege zu würdevoller\nArbeit öffnet und die\nZusammenarbeit zwischen\nden Generationen eine\nZukunft möglich macht,\nin der jede Person ihre\nTalente für den Dienst am\nGemeinwohl einsetzen kann.",
+    "Für den rechten Gebrauch\nder künstlichen Intelligenz\nBeten wir, dass die\nEntwicklung der künstlichen\nIntelligenz immer im\nDienst der menschlichen\nWürde steht und wir sie mit\nWeisheit zu nützen wissen.",
+    "Für die Großeltern und\nältere Menschen\nBeten wir, dass die\nGlieder der Kirche den\nSchatz des Glaubens und\nder Weisheit schätzen,\nden uns die Großeltern und\nältere Menschen bieten,\nund bereit sind, aus ihrer\nErfahrung zu lernen.",
+    "Für die Berufung\njunger Menschen\nBeten wir, dass die\nJugendlichen auf der Suche\nnach ihrer eigenen Berufung\nin Jesus Christus einen\nWeggefährten erkennen, dem\nsie ihr Herz öffnen können.",
+    "Für eine umfassende\nökologische Umkehr\nBeten wir, dass wir lernen,\neine neue Beziehung mit\nder Schöpfung zu leben,\nsie durch Gesetze zu schützen\nund in der Betrachtung\nder Schöpfung den Weg zu\neinem harmonischeren und\ndankbareren Leben finden.",
+    "Für die\nchristlichen Gemeinschaften\nBeten wir, dass jede Pfarrei,\nGemeinschaft oder\nchristliche Gruppe ein\nZentrum missionarischer\nAusstrahlung sein möge,\ndas neue Jünger im Dienst\ndes Evangeliums heranbildet.",
+    "Für die Integration\nder Migranten\nBeten wir, dass die\nMigranten und Vertriebenen,\nbegleitet und getröstet\ndurch die Heilige Familie\nin ihrem eigenen Weg\nder Entwurzelung,\nGemeinschaften finden,\ndie sie mit Würde,\nSolidarität und wirklicher\nIntegration aufnehmen.",
+    "Für die christliche\nBerufung der Familie\nBeten wir, dass die\nchristlichen Familien\nlebendige Zeugen des\nEvangeliums in der\nGesellschaft sein mögen,\ndie immer mehr lernen,\nHeimstätten zu sein, in denen\nder Glaube, die Hoffnung und\ndie Liebe gepflegt werden."
+  ]
+}

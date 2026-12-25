@@ -1,0 +1,40 @@
+{
+  "format": "smartrosary-intentions-v1",
+  "id": "papal-2027-pl",
+  "language": "pl",
+  "hardwareId": "esp32-s3-touch-amoled-1-75",
+  "label": "Polski · Papieskie intencje modlitewne 2027",
+  "filename": "nvs-intentions-papal-2027-pl.bin",
+  "partitionSize": 20480,
+  "nvsVersion": 2,
+  "numIntentions": 12,
+  "iS": "Styczeń 2027\nLuty 2027\nMarzec 2027\nKwiecień 2027\nMaj 2027\nCzerwiec 2027\nLipiec 2027\nSierpień 2027\nWrzesień 2027\nPaździernik 2027\nListopad 2027\nGrudzień 2027",
+  "titles": [
+    "Styczeń 2027",
+    "Luty 2027",
+    "Marzec 2027",
+    "Kwiecień 2027",
+    "Maj 2027",
+    "Czerwiec 2027",
+    "Lipiec 2027",
+    "Sierpień 2027",
+    "Wrzesień 2027",
+    "Październik 2027",
+    "Listopad 2027",
+    "Grudzień 2027"
+  ],
+  "descs": [
+    "O odkrycie\nmocy modlitwy.\nMódlmy się, aby\nwszyscy w Kościele\nodkryli moc modlitwy\njako osobistego\nspotkania z Panem,\nktóre przemienia\nnasze serca i świat.",
+    "Aby ci, którzy\ntroszczą się o innych,\ndoświadczali troski.\nMódlmy się, aby ci,\nktórzy troszczą się\no integralne zdrowie\ninnych, otrzymywali\npotrzebne wsparcie\noraz aby\nz cierpliwością,\nmądrością i męstwem\notwierali drogi\nwewnętrznego uzdro-\nwienia i nadziei.",
+    "O poszanowanie god-\nności życia ludzkiego.\nMódlmy się,\nabyśmy – w kulturze\nskoncentrowanej\nna wydajności\ni natychmiastowych\nrezultatach – byli\nzdolni odkrywać\ni doceniać\nniepowtarzalną\ngodność każdej\nosoby – zarówno\nwłasną, jak i innych.",
+    "Aby sztuka\nbyła darem,\nktóry uczłowiecza.\nMódlmy się,\naby sztuka była\npostrzegana jako\nprawdziwy dar,\nktóry nas uczłowiecza,\npodnosi ducha\ni pomaga\nkontemplować piękno\nBoga w stworzeniu.",
+    "O możliwości zatrud-\nnienia dla wszystkich.\nMódlmy się, aby\nrozwój technologiczny\nsprzyjał tworzeniu\ngodziwych miejsc\npracy oraz\naby współpraca\nmiędzypokoleniowa\nprowadziła ku\nprzyszłości, w której\nkażdy może\noddać swoje\ntalenty na służbę\ndobru wspólnemu.",
+    "O dobre\nkorzystanie ze\nsztucznej inteligencji.\nMódlmy się, aby\nsztuczna inteligencja\nbyła zawsze\nrozwijana w służbie\ngodności osoby\nludzkiej oraz abyśmy\npotrafili mądrze\nz niej korzystać.",
+    "Za dziadków\ni osoby starsze.\nMódlmy się,\naby członkowie\nKościoła zawsze\ndoceniali skarb\nwiary i mądrości\nprzekazywany przez\ndziadków i osoby\nstarsze oraz by byli\ngotowi uczyć się\nz ich doświadczenia.",
+    "O powołania wśród\nludzi młodych.\nMódlmy się, aby\nmłodzi, poszukujący\nwłasnego powołania,\nrozpoznawali\nw Jezusie Chrystusie\nTowarzysza drogi,\nprzed którym mogą\notworzyć swoje serca.",
+    "O integralne\nnawrócenie\nekologiczne.\nMódlmy się,\nabyśmy uczyli się\nżyć w nowej relacji\nze stworzeniem,\nchroniąc je\nw duchu sprawiedli-\nwości oraz abyśmy\nw kontemplowaniu\nstworzenia\nodnajdywali drogę\nku życiu bardziej\nharmonijnemu\ni pełnemu\nwdzięczności.",
+    "Za wspól-\nnoty chrześcijańskie.\nMódlmy się,\naby każda parafia,\nwspólnota czy grupa\nchrześcijańska była\nośrodkiem misyjnego\ndynamizmu,\nformującym nowych\nuczniów w służ-\nbie Ewangelii.",
+    "O integrację\nmigrantów.\nMódlmy się,\naby migranci\ni osoby przesiedlone\n– prowadzeni\ni umacniani przez\nŚwiętą Rodzinę na\ndrodze doświadczenia\nwykorzenienia –\nznajdowali wspólnoty,\nktóre przyjmą\nich z godnością,\nw duchu solidarności\ni prawdziwej\nintegracji.",
+    "O chrześcijańskie\npowołanie rodziny.\nMódlmy się,\naby rodziny\nchrześcijańskie\nbyły żywymi\nświadkami Ewangelii\nw społeczeństwie\noraz aby coraz\npełniej uczyły się być\nogniskami, w których\npielęgnuje się wiarę,\nnadzieję i miłość."
+  ]
+}

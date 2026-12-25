@@ -18,6 +18,29 @@ The Smart Rosary logo opens the [product home page](https://drlechk.github.io/sm
 - `packages/*.json` contains multi-entry publishable intention package source
   data.
 
+## The Pope’s prayer intentions for 2027
+
+Select one of the seven `papal-2027-<language>` packages. Each contains
+January through December in order. The month and year identify the slot.
+The first paragraph contains the published heading and the second the
+prayer. Set dates separately in the planner.
+
+The [Pope’s Worldwide Prayer Network](https://www.popesprayer.va/pray/)
+published these annual sheets for 2027 (checked 25 December 2026).
+
+- [Deutsch](https://www.popesprayer.va/wp-content/uploads/2026/02/DE-GEBETSANLIEGEN-DES-HEILIGEN-VATERS-FUR-2027.pdf)
+- [English](https://www.popesprayer.va/wp-content/uploads/2026/01/ENG-POPE-LEO-XIV-PRAYER-INTENTIONS-2027.pdf)
+- [Español](https://www.popesprayer.va/wp-content/uploads/2026/01/ESP-INTENCIONES-PAPA-LEON-XIV-1.pdf)
+- [Français](https://www.popesprayer.va/wp-content/uploads/2026/01/FR-INTENTIONS-2027-PAPE-LEON-XIV-2027.pdf)
+- [Italiano](https://www.popesprayer.va/wp-content/uploads/2026/01/ITA-INTENZIONI-PAPA-LEON-XIV.pdf)
+- [Polski](https://www.popesprayer.va/wp-content/uploads/2026/02/PL-INTENCJE-PAPIESKIE-2027.pdf)
+- [Português](https://www.popesprayer.va/wp-content/uploads/2026/01/PT-INTENCOES-DE-ORACAO-DO-SANTO-PADRE_2027.pdf)
+
+The network lists no Latin edition for 2027. Do not substitute a translation.
+When checking the Italian sheet, compare the rendered page because its
+text layer misreads some ligatures. The device profiles add line breaks
+and discretionary hyphens. The package sources retain the original wording.
+
 ## Generate Published Binaries
 
 From the intentions editor repository:

@@ -122,3 +122,28 @@ test('the published entry point declares its own canonical URL', () => {
   ]);
   assert.doesNotMatch(head, /noindex/i);
 });
+
+test('2027 papal editions pair each localized month with its heading and prayer', () => {
+  const { items } = JSON.parse(readFileSync('dist/intentions-data.json'));
+  const editions = items.filter(item => item.id.startsWith('papal-2027-'));
+  assert.deepEqual(editions.map(item => item.language).sort(), ['de','en','es','fr','it','pl','pt']);
+  for (const { id, language, type, count, entries, source } of editions) {
+    assert.equal(id, 'papal-2027-' + language);
+    assert.equal(type, 'package');
+    assert.equal(count, 12);
+    const pkg = JSON.parse(readFileSync(source));
+    const month = new Intl.DateTimeFormat(language, { month: 'long', timeZone: 'UTC' });
+    const titles = Array.from({length: 12}, (_, i) => {
+      const name = month.format(Date.UTC(2027, i, 1));
+      return name[0].toUpperCase() + name.slice(1) + ' 2027';
+    });
+    assert.deepEqual(pkg.titles, titles);
+    assert.equal(pkg.iS, titles.join('\n'));
+    assert.equal(new Set(pkg.descs).size, 12);
+    assert.deepEqual(entries, titles.map((title, i) => ({index: i+1, title, desc: pkg.descs[i]})));
+    for (const desc of pkg.descs) {
+      assert.match(desc, /^[^\n]+\n[^\n]+\.$/u);
+      assert.doesNotMatch(desc, /[ﬀ-ﬆ*�]|\p{L};\p{L}|\.\.$/u);
+    }
+  }
+});

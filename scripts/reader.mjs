@@ -10,19 +10,32 @@ export const displays = {
   'esp32-s3-touch-amoled-1-8-landscape': [448,368],
 };
 
-const cuts=new Map([
-  'bu-do-wa-nia','to-wa-rzy-sze-nie','ludz-kie-go','po-trze-bu-ją','zna-leź-li','wspo-ma-ga-ła','mię-dzy-ludz-kich','ro-ze-zna-nia','umie-jęt-ność',
-  'do-świad-czy-li','stwo-rze-nia-mi','sza-cun-ku','współ-pra-co-wa-li',
-  'spra-wie-dli-wo-ści','bra-ter-stwa','wspól-no-tach','prze-ży-wa-ją-cych',
-  'du-cho-we','ano-ni-mo-wo-ścią','wspól-no-ty','dusz-pa-ster-stwa',
-  'po-ma-ga-ją-ce-go','prze-zwy-cię-żyć','styg-ma-ty-za-cję','psy-chicz-ny-mi',
-  'dys-kry-mi-na-cję','cho-ro-ba-mi','mi-ło-ścią','nie-na-ro-dzo-ne-go',
-  'na-zna-czo-nych','wza-jem-nej','wszyst-ki-mi','re-li-gij-nych',
-].map(pattern=>{
-  const word=pattern.replaceAll('-','');
-  let at=0;
-  return [word,pattern.split('-').map(t=>at+=t.length).filter(i=>i>=3&&i<=word.length-3)];
-}));
+function breakPoints(patterns) {
+  return new Map(patterns.map(pattern => {
+    const word = pattern.replaceAll('-', '');
+    let at = 0;
+    const offsets = pattern.split('-').map(t => at += t.length);
+    return [word, offsets.filter(i => i >= 3 && i <= word.length - 3)];
+  }));
+}
+
+const cuts = {
+  de: breakPoints(['Arbeitsgelegen-heiten', 'christli-chen', 'missionari-scher', 'Evange-liums']),
+  en: breakPoints(['Chris-tian']),
+  fr: breakPoints(['communau-tés']),
+  it: breakPoints(["dell'in-telli-genza"]),
+  pt: breakPoints(['comunida-des', 'desenra-iza-mento']),
+  pl: breakPoints([
+    'uzdro-wienia', 'skoncentro-wanej', 'międzypo-koleniowa', 'zatrud-nienia', 'służ-bie', 'god-ności',
+    'bu-do-wa-nia','to-wa-rzy-sze-nie','ludz-kie-go','po-trze-bu-ją','zna-leź-li','wspo-ma-ga-ła','mię-dzy-ludz-kich','ro-ze-zna-nia','umie-jęt-ność',
+    'do-świad-czy-li','stwo-rze-nia-mi','sza-cun-ku','współ-pra-co-wa-li',
+    'spra-wie-dli-wo-ści','bra-ter-stwa','wspól-no-tach','prze-ży-wa-ją-cych',
+    'du-cho-we','ano-ni-mo-wo-ścią','wspól-no-ty','dusz-pa-ster-stwa',
+    'po-ma-ga-ją-ce-go','prze-zwy-cię-żyć','styg-ma-ty-za-cję','psy-chicz-ny-mi',
+    'dys-kry-mi-na-cję','cho-ro-ba-mi','mi-ło-ścią','nie-na-ro-dzo-ne-go',
+    'na-zna-czo-nych','wza-jem-nej','wszyst-ki-mi','re-li-gij-nych',
+  ]),
+};
 
 export function reader(id) {
   const [width,height] = displays[id];
@@ -41,14 +54,14 @@ export function reader(id) {
     return length;
   }
   function wrap(text, language) {
-    // Permit only reviewed Polish syllable boundaries, and only when they
+    // Permit only reviewed syllable boundaries, and only when they
     // prevent an isolated word or an otherwise overflowing line.
     const options=[{at:0,skip:0}];
     for(const word of text.matchAll(/\S+/gu)) {
       if(word.index)options.push({at:word.index-1,skip:1});
-      if(language==='pl') {
+      if(cuts[language]) {
         const stem=word[0].replace(/[,.]$/u,'');
-        for(const offset of cuts.get(stem)??[]) options.push({at:word.index+offset,skip:0});
+        for(const offset of cuts[language].get(stem)??[]) options.push({at:word.index+offset,skip:0});
       }
     }
     options.push({at:text.length,skip:0});

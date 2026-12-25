@@ -1,0 +1,40 @@
+{
+  "format": "smartrosary-intentions-v1",
+  "id": "papal-2027-es",
+  "language": "es",
+  "hardwareId": "esp32-s3-touch-amoled-1-8-portrait",
+  "label": "Español · Intenciones de oración del Papa 2027",
+  "filename": "nvs-intentions-papal-2027-es.bin",
+  "partitionSize": 20480,
+  "nvsVersion": 2,
+  "numIntentions": 12,
+  "iS": "Enero 2027\nFebrero 2027\nMarzo 2027\nAbril 2027\nMayo 2027\nJunio 2027\nJulio 2027\nAgosto 2027\nSeptiembre 2027\nOctubre 2027\nNoviembre 2027\nDiciembre 2027",
+  "titles": [
+    "Enero 2027",
+    "Febrero 2027",
+    "Marzo 2027",
+    "Abril 2027",
+    "Mayo 2027",
+    "Junio 2027",
+    "Julio 2027",
+    "Agosto 2027",
+    "Septiembre 2027",
+    "Octubre 2027",
+    "Noviembre 2027",
+    "Diciembre 2027"
+  ],
+  "descs": [
+    "Por el descubrimiento\nde la fuerza de\nla oración.\nOremos para que\ntodos en la Iglesia\ndescubramos el\npoder de la oración\ncomo encuentro\npersonal con el Señor,\nque transforma nuestro\ncorazón y el mundo.",
+    "Por el cuidado de\nquienes cuidan.\nOremos por quienes\ncuidan la salud integral\nde los demás para\nque reciban el apoyo\nnecesario y puedan,\ncon paciencia, sabiduría\ny fortaleza, abrir\ncaminos de sanación\ninterior y esperanza.",
+    "Por el respeto de\nla dignidad de la\nvida humana.\nOremos para que, ante\nuna cultura centrada\nen la productividad y\nla inmediatez, seamos\ncapaces de descubrir\ny valorar la dignidad\núnica de cada persona,\ntanto la nuestra como\nla de los demás.",
+    "Por el arte como don\nque humaniza.\nOremos para que el\narte sea acogido como\nun verdadero don\nque nos humaniza,\neleva el espíritu y ayuda\na contemplar la belleza\nde Dios en la creación.",
+    "Por las oportunidades\nlaborales para todos.\nOremos para que el\ndesarrollo tecnológico\nabra caminos de trabajo\ndigno y la colaboración\nentre generaciones\nfortalezca un futuro\ndonde cada persona\npueda ofrecer sus\ntalentos al servicio\ndel bien común.",
+    "Por un buen uso de la\ninteligencia artificial.\nOremos para que\nel desarrollo de la\ninteligencia artificial\nesté siempre al servicio\nde la dignidad humana\ny sepamos usarla\ncon sabiduría.",
+    "Por los abuelos\ny ancianos.\nOremos para que los\nmiembros de la Iglesia\nvaloremos el tesoro\nde fe y de sabiduría\nque nos ofrecen los\nabuelos y ancianos,\ndispuestos a aprender\nde su experiencia.",
+    "Por la vocación de\nlos jóvenes.\nOremos para que los\njóvenes en búsqueda\nde su vocación propia\nreconozcan a Jesucristo\ncomo compañero de\ncamino a quien pueden\nabrir su corazón.",
+    "Por una conversión\necológica integral.\nOremos para que\naprendamos a vivir\nuna relación nueva\ncon la creación,\nprotegiéndola con\njusticia y encontrando\nen la contemplación\nde lo creado el camino\nhacia una vida más\narmoniosa y agradecida.",
+    "Por las\ncomunidades cristianas.\nOremos para que cada\nparroquia, comunidad\no grupo cristiano sea\nun centro de irradiación\nmisionera que forme\nnuevos discípulos al\nservicio del Evangelio.",
+    "Por la integración\nde los migrantes.\nOremos para que\nlos migrantes\ny desplazados,\nacompañados y\nconsolados por la\nSagrada Familia en\nsu propio camino de\ndesarraigo, encuentren\ncomunidades que los\nacojan con dignidad,\nsolidaridad y\nverdadera integración.",
+    "Por la vocación cristiana\nde la familia.\nOremos para que las\nfamilias cristianas\nsean testigos vivos del\nEvangelio en la sociedad\naprendiendo cada vez\nmás a ser hogares\ndonde se cultive la fe,\nla esperanza y el amor."
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "format": "smartrosary-intentions-v1",
+  "id": "papal-2027-pt",
+  "language": "pt",
+  "hardwareId": "esp32-s3-touch-amoled-1-75",
+  "label": "Português · Intenções de oração do Papa 2027",
+  "filename": "nvs-intentions-papal-2027-pt.bin",
+  "partitionSize": 20480,
+  "nvsVersion": 2,
+  "numIntentions": 12,
+  "iS": "Janeiro 2027\nFevereiro 2027\nMarço 2027\nAbril 2027\nMaio 2027\nJunho 2027\nJulho 2027\nAgosto 2027\nSetembro 2027\nOutubro 2027\nNovembro 2027\nDezembro 2027",
+  "titles": [
+    "Janeiro 2027",
+    "Fevereiro 2027",
+    "Março 2027",
+    "Abril 2027",
+    "Maio 2027",
+    "Junho 2027",
+    "Julho 2027",
+    "Agosto 2027",
+    "Setembro 2027",
+    "Outubro 2027",
+    "Novembro 2027",
+    "Dezembro 2027"
+  ],
+  "descs": [
+    "Pela descoberta da\nforça da oração.\nRezemos para que\ntodos na Igreja\ndescubramos o poder\nda oração como\nencontro pessoal\ncom o Senhor, que\ntransforma o nosso\ncoração e o mundo.",
+    "Pelo cuidado dos que\ncuidam da saúde\nintegral dos outros.\nRezemos por aqueles\nque cuidam da\nsaúde integral dos\noutros, para que\nrecebam o apoio\nnecessário e possam,\ncom paciência,\nsabedoria e fortaleza,\nabrir caminhos\nde cura interior e\nde esperança.",
+    "Pelo respeito pela\ndignidade da\nvida humana.\nRezemos para que,\nperante uma\ncultura centrada\nna produtividade\ne no imediatismo,\nsejamos capazes de\ndescobrir e valorizar\na dignidade única\nde cada pessoa,\ntanto a nossa como\na dos outros.",
+    "Pela arte como dom\nque humaniza.\nRezemos para que\na arte seja acolhida\ncomo um verdadeiro\ndom que nos\nhumaniza, eleva o\nespírito e ajuda a\ncontemplar a beleza\nde Deus na criação.",
+    "Por oportunidades de\ntrabalho para todos.\nRezemos para que\no desenvolvimento\ntecnológico abra\ncaminhos de trabalho\ndigno e a colaboração\nentre gerações\nfortaleça um futuro\nonde cada pessoa\npossa oferecer os seus\ntalentos ao serviço\ndo bem comum.",
+    "Pelo bom uso da\ninteligência artificial.\nRezemos para que o\ndesenvolvimento da\ninteligência artificial\nesteja sempre ao\nserviço da dignidade\nhumana e saibamos\nusá-la com sabedoria.",
+    "Pelos avós e idosos.\nRezemos para que os\nmembros da Igreja\nvalorizem o tesouro\nde fé e sabedoria que\nnos oferecem os avós\ne idosos, dispostos\na aprender com a\nsua experiência.",
+    "Pela vocação\ndos jovens.\nRezemos para que os\njovens, na busca da\nsua própria vocação,\nreconheçam Jesus\nCristo como\ncompanheiro de\ncaminho, a quem\npodem abrir o\nseu coração.",
+    "Por uma conversão\necológica integral.\nRezemos para que\naprendamos a\nviver uma relação\nnova com a criação,\nprotegendo-a com\njustiça e encontrando\nna contemplação do\ncriado o caminho\npara uma vida\nmais harmoniosa\ne agradecida.",
+    "Pelas comunida-\ndes cristãs.\nRezemos para que\ncada paróquia,\ncomunidade ou\ngrupo cristão\nseja um centro de\nirradiação missionária\nque forme novos\ndiscípulos ao serviço\ndo Evangelho.",
+    "Pela integração\ndos migrantes.\nRezemos para\nque os migrantes\ne deslocados,\nacompanhados e\nconsolados pela\nSagrada Família\nno seu caminho\nde desenraiza-\nmento, encontrem\ncomunidades que\nos acolham\ncom dignidade,\nsolidariedade e\nverdadeira integração.",
+    "Pela vocação cristã\nda família.\nRezemos para que\nas famílias cristãs\nsejam testemunhas\nvivas do Evangelho\nna sociedade,\naprendendo cada vez\nmais a serem lares\nonde se cultive a fé,\na esperança e o amor."
+  ]
+}

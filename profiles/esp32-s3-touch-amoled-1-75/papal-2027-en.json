@@ -1,0 +1,40 @@
+{
+  "format": "smartrosary-intentions-v1",
+  "id": "papal-2027-en",
+  "language": "en",
+  "hardwareId": "esp32-s3-touch-amoled-1-75",
+  "label": "English · The Pope’s Prayer Intentions 2027",
+  "filename": "nvs-intentions-papal-2027-en.bin",
+  "partitionSize": 20480,
+  "nvsVersion": 2,
+  "numIntentions": 12,
+  "iS": "January 2027\nFebruary 2027\nMarch 2027\nApril 2027\nMay 2027\nJune 2027\nJuly 2027\nAugust 2027\nSeptember 2027\nOctober 2027\nNovember 2027\nDecember 2027",
+  "titles": [
+    "January 2027",
+    "February 2027",
+    "March 2027",
+    "April 2027",
+    "May 2027",
+    "June 2027",
+    "July 2027",
+    "August 2027",
+    "September 2027",
+    "October 2027",
+    "November 2027",
+    "December 2027"
+  ],
+  "descs": [
+    "That the power\nof prayer might\nbe discovered.\nLet us pray that\neveryone in the\nChurch might\ndiscover the power\nof prayer as a\npersonal encounter\nwith the Lord that\ntransforms our hearts\nand the world.",
+    "That those who care\nfor others might\nreceive care.\nLet us pray that\nthose who care for\nthe holistic health of\nothers might receive\nthe support they\nneed, and that with\npatience, wisdom,\nand fortitude,\nthey might open\navenues of inner\nhealing and hope.",
+    "That the dignity of\nhuman life might\nbe respected.\nLet us pray that in\na culture focused\non productivity\nand instant results,\nwe might be capable\nof discovering and\nappreciating the\nunique dignity\nof each person,\nboth our own and\nthat of others.",
+    "That art might be a\ngift that humanizes.\nLet us pray that art\nmight be perceived\nas a true gift that\nhumanizes us, lifts up\nthe spirit, and helps\nus contemplate God’s\nbeauty in creation.",
+    "That there be\njob opportunities\nfor everyone.\nLet us pray\nthat technological\ndevelopment might\nopen dignified work\nopportunities, and\nthat intergenerational\ncollaboration might\nbring a future in\nwhich every person\ncan put their talents\nat the service of the\ncommon good.",
+    "For the good use of\nartificial intelligence.\nLet us pray that\nartificial intelligence\nmight always be\ndeveloped to serve\nhuman dignity and\nthat we might know\nhow to use it wisely.",
+    "For grandparents\nand the elderly.\nLet us pray that\nmembers of the\nChurch might always\nappreciate the\ntreasure of faith and\nwisdom offered to us\nby grandparents and\nthe elderly, and be\nwilling to learn from\ntheir experience.",
+    "For the vocation of\nyoung people.\nLet us pray that young\npeople in search of\ntheir own vocation\nmight recognize\nin Jesus Christ a\ncompanion on the\nway to whom they\ncan open their hearts.",
+    "For integral\necological conversion.\nLet us pray that we\nmight learn how\nto live in a new\nrelationship with\ncreation, protecting it\nwith justice, and that,\nin contemplating\ncreation, we might\nfind the path toward a\nmore harmonious and\ngrateful existence.",
+    "For Chris-\ntian communities.\nLet us pray that each\nparish, community,\nor Christian group\nmight be a center of\nmissionary outreach\nthat forms new\ndisciples at the\nservice of the Gospel.",
+    "For the integration\nof migrants.\nLet us pray that,\naccompanied and\ncomforted by the\nHoly Family on their\nown journey of being\nuprooted, migrants\nand displaced\npersons might find\ncommunities that\nwelcome them with\ndignity, solidarity,\nand true integration.",
+    "For the Christian\nvocation of the family.\nLet us pray that\nChristian families\nmight be living\nwitnesses of the\nGospel in society,\nand that they might\nlearn more and more\nhow to be hearths\nwhere faith, hope, and\nlove are cultivated."
+  ]
+}
