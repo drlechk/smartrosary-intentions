@@ -93,7 +93,7 @@
       border-color: rgba(255, 255, 255, 0.62);
     }
 
-    select option { color: #111827; }
+    select option { color: var(--sr-ink); background: var(--sr-card); }
     select:focus,
     input[type="search"]:focus {
       outline: 2px solid var(--accent);
@@ -180,15 +180,45 @@
 
     .tools {
       display: grid;
-      grid-template-columns: minmax(170px, 220px) minmax(170px, 220px) minmax(0, 1fr);
-      gap: 0.85rem;
+      grid-template-columns: minmax(9rem, .65fr) minmax(0, 1.65fr) minmax(0, 1fr);
+      gap: 1rem;
       align-items: end;
-      margin-bottom: 1rem;
-      padding: 1rem;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 10px;
+      margin: 1.35rem 0;
     }
+
+    html[data-site] main .panel :is(.tools,.field) { background: transparent; }
+    html[data-site] main .panel .field :is(select,input[type="search"]) {
+      height: 46px;
+      padding: 0 0.9rem;
+      background: var(--sr-page);
+      color: var(--sr-ink);
+      border: 1px solid var(--sr-line);
+      border-radius: 12px;
+      text-overflow: ellipsis;
+    }
+    html[data-site] main .panel .field :is(select,input[type="search"]):focus {
+      border-color: var(--sr-blue);
+      outline: 3px solid var(--sr-soft);
+      outline-offset: 0;
+    }
+    .search-control { position: relative; }
+    .search-control svg {
+      position: absolute;
+      left: .85rem;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--sr-muted);
+      pointer-events: none;
+    }
+    html[data-site] main .panel .field #search { padding-left: 2.6rem; }
+    .install-links {
+      margin: 1.5rem 0 0;
+      border-top: 1px solid var(--sr-line);
+      padding-top: 1.25rem;
+      line-height: 1.75;
+      text-align: center;
+    }
+    .install-links a { font-weight: 750; }
 
     .field {
       display: flex;
@@ -442,7 +472,10 @@
         </div>
         <div class="field">
           <label for="search" id="searchLabel">Szukaj</label>
-          <input id="search" type="search" placeholder="Tytuł lub treść">
+          <div class="search-control">
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+            <input id="search" type="search" placeholder="Tytuł lub treść">
+          </div>
         </div>
       </div>
 
@@ -482,6 +515,7 @@
         </div>
       </div>
       <div class="empty" id="emptyState" hidden>Brak intencji do pokazania.</div>
+      <p class="install-links" id="installLinks"><a href="https://drlechk.github.io/smartrosary-dashboard/#intentionsTitle">Dashboard</a><a href="https://drlechk.github.io/smartrosary-web-installer/?setup=existing#otaIntsBox">Installer</a></p>
     </section>
   </main>
 
@@ -495,6 +529,7 @@
   <script>
     const translations = {
       pl: {
+        install: "Aby zainstalować intencje na swoim różańcu, skorzystaj z |panelu sterowania| lub |instalatora|.",
         uiLanguage: 'Język strony:',
         pageTitle: 'Intencje',
         pageLead: 'Przeglądaj aktualne presety i pakiety intencji z repozytorium SmartRosary.',
@@ -523,6 +558,7 @@
         countMany: '{n} intencji',
       },
       en: {
+        install: "Install intentions on your Smart Rosary using the |Dashboard| or the |Installer|.",
         uiLanguage: 'Page language:',
         pageTitle: 'Intentions',
         pageLead: 'Browse the current SmartRosary intention presets and packages from this repository.',
@@ -551,6 +587,7 @@
         countMany: '{n} intentions',
       },
       de: {
+        install: "Du kannst Anliegen über das |Dashboard| oder den |Installer| auf deinem Smart Rosary installieren.",
         uiLanguage: 'Seitensprache:',
         pageTitle: 'Anliegen',
         pageLead: 'Durchsuche die aktuellen SmartRosary-Anliegen und Pakete aus diesem Repository.',
@@ -579,6 +616,7 @@
         countMany: '{n} Anliegen',
       },
       fr: {
+        install: "Installez les intentions sur votre Smart Rosary depuis le |tableau de bord| ou le |programme d’installation|.",
         uiLanguage: 'Langue de la page :',
         pageTitle: 'Intentions',
         pageLead: 'Parcourez les intentions et les paquets SmartRosary actuels depuis ce dépôt.',
@@ -607,6 +645,7 @@
         countMany: '{n} intentions',
       },
       es: {
+        install: "Instala las intenciones en tu Smart Rosary desde el |panel de control| o el |instalador|.",
         uiLanguage: 'Idioma de la página:',
         pageTitle: 'Intenciones',
         pageLead: 'Explora las intenciones y paquetes actuales de SmartRosary desde este repositorio.',
@@ -635,6 +674,7 @@
         countMany: '{n} intenciones',
       },
       it: {
+        install: "Installa le intenzioni sul tuo Smart Rosary dalla |dashboard| o con il |programma di installazione|.",
         uiLanguage: 'Lingua della pagina:',
         pageTitle: 'Intenzioni',
         pageLead: 'Sfoglia le intenzioni e i pacchetti SmartRosary attuali da questo repository.',
@@ -663,6 +703,7 @@
         countMany: '{n} intenzioni',
       },
       pt: {
+        install: "Instale as intenções no seu Smart Rosary através do |painel de controlo| ou do |instalador|.",
         uiLanguage: 'Idioma da página:',
         pageTitle: 'Intenções',
         pageLead: 'Veja as intenções e os pacotes SmartRosary atuais deste repositório.',
@@ -691,6 +732,7 @@
         countMany: '{n} intenções',
       },
       la: {
+        install: "Intentiones in rosarium tuum per |tabulam administrationis| aut per |instrumentum institutionis| transferre potes.",
         uiLanguage: 'Lingua paginae:',
         pageTitle: 'Intentiones',
         pageLead: 'Inspice intentiones et fasciculos SmartRosary ex hoc repositorio.',
@@ -751,6 +793,12 @@
       $('pageTitle').textContent = t('pageTitle');
       document.querySelector('.sr-wordmark span').textContent = t('pageTitle');
       $('pageLead').textContent = t('pageLead');
+      const [intro, dashboard, or, installer, end] = t('install').split('|');
+      const links = $('installLinks');
+      const [first, second] = links.querySelectorAll('a');
+      first.textContent = dashboard;
+      second.textContent = installer;
+      links.replaceChildren(intro, first, or, second, end);
       $('summaryStats').setAttribute('aria-label', t('summaryLabel'));
       $('statItemsLabel').textContent = t('statItems');
       $('statSinglesLabel').textContent = t('statSingles');
